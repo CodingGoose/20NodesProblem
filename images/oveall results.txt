@@ -1,0 +1,672 @@
+
+GRASP Runs 4, 7, and 22 results
+
+Run,1-Hop Airports,1-Hop Coverage (%),2-Hop Airports,2-Hop Coverage (%),Routing Unconstrained,Routing Constrained,Routing Penalty,Worst 1-Hop Drop (%),Critical Hub 1-Hop,Worst 2-Hop Drop (%),Critical Hub 2-Hop,1-Hop Econ Value,1-Hop Econ Coverage (%),2-Hop Econ Value,2-Hop Econ Coverage (%)
+4,1172,34.22,3019,88.15,4.08,4.23,0.16,2.83,PEK,1.96,GRU,1.10e+17,89.50,1.22e+17,99.28
+7,1265,36.93,3009,87.85,4.08,4.21,0.13,2.95,PEK,2.92,ANC,1.10e+17,89.31,1.22e+17,99.13
+22,1225,35.77,3034,88.58,4.08,4.24,0.16,2.98,PEK,2.10,GRU,1.10e+17,89.05,1.22e+17,99.28
+
+Composite Greedy Algo
+C:\Users\DanIs\PycharmProjects\20Nodes\.venv\Scripts\python.exe C:\Users\DanIs\PycharmProjects\20Nodes\solutions\composite_solution.py 
+Building graph...
+Loaded cached centrality scores.
+
+Starting Greedy Optimization for the 20-Hub Problem...
+
+Hub 1: CDG (Charles de Gaulle International Airport)
+  -> New Airports Covered: 1968
+  -> Total Global Coverage: 1968
+
+Hub 2: LAX (Los Angeles International Airport)
+  -> New Airports Covered: 295
+  -> Total Global Coverage: 2263
+
+Hub 3: DXB (Dubai International Airport)
+  -> New Airports Covered: 153
+  -> Total Global Coverage: 2416
+
+Hub 4: ANC (Ted Stevens Anchorage International Airport)
+  -> New Airports Covered: 100
+  -> Total Global Coverage: 2516
+
+Hub 5: PEK (Beijing Capital International Airport)
+  -> New Airports Covered: 87
+  -> Total Global Coverage: 2603
+
+Hub 6: GRU (Guarulhos - Governador André Franco Montoro International Airport)
+  -> New Airports Covered: 85
+  -> Total Global Coverage: 2688
+
+Hub 7: SIN (Singapore Changi Airport)
+  -> New Airports Covered: 83
+  -> Total Global Coverage: 2771
+
+Hub 8: YYZ (Lester B. Pearson International Airport)
+  -> New Airports Covered: 46
+  -> Total Global Coverage: 2817
+
+Hub 9: BNE (Brisbane International Airport)
+  -> New Airports Covered: 54
+  -> Total Global Coverage: 2871
+
+Hub 10: AMS (Amsterdam Airport Schiphol)
+  -> New Airports Covered: 27
+  -> Total Global Coverage: 2898
+
+Hub 11: YUL (Montreal / Pierre Elliott Trudeau International Airport)
+  -> New Airports Covered: 21
+  -> Total Global Coverage: 2919
+
+Hub 12: BOG (El Dorado International Airport)
+  -> New Airports Covered: 18
+  -> Total Global Coverage: 2937
+
+Hub 13: SEA (Seattle Tacoma International Airport)
+  -> New Airports Covered: 15
+  -> Total Global Coverage: 2952
+
+Hub 14: DME (Domodedovo International Airport)
+  -> New Airports Covered: 7
+  -> Total Global Coverage: 2959
+
+Hub 15: ARN (Stockholm-Arlanda Airport)
+  -> New Airports Covered: 11
+  -> Total Global Coverage: 2970
+
+Hub 16: YZF (Yellowknife Airport)
+  -> New Airports Covered: 21
+  -> Total Global Coverage: 2991
+
+Hub 17: JED (King Abdulaziz International Airport)
+  -> New Airports Covered: 12
+  -> Total Global Coverage: 3003
+
+Hub 18: BET (Bethel Airport)
+  -> New Airports Covered: 10
+  -> Total Global Coverage: 3013
+
+Hub 19: ATL (Hartsfield Jackson Atlanta International Airport)
+  -> New Airports Covered: 5
+  -> Total Global Coverage: 3018
+
+Hub 20: LIS (Humberto Delgado Airport (Lisbon Portela Airport))
+  -> New Airports Covered: 11
+  -> Total Global Coverage: 3029
+
+Optimization Complete.
+========================================
+NETWORK COVERAGE EVALUATION
+========================================
+
+--- 1-Hop Reach (Direct Flights) ---
+Total Airports Reached: 1217
+Global Coverage: 35.53%
+
+--- 2-Hop Reach (One Layover) ---
+Total Airports Reached: 3029
+Global Coverage: 88.44%
+
+========================================
+========================================
+ROUTING EFFICIENCY (SHORTEST PATHS)
+========================================
+
+Average Unconstrained Path: 4.08 flights
+Average Hub-Constrained Path: 4.24 flights
+Efficiency Penalty (Delta): +0.16 flights per trip
+
+========================================
+========================================
+NETWORK RESILIENCE (FAULT TOLERANCE)
+========================================
+
+Base 1-Hop Coverage: 35.53%
+Worst-Case 1-Hop Drop: -2.98% (If PEK - Beijing Capital International Airport fails)
+
+Base 2-Hop Coverage: 88.44%
+Worst-Case 2-Hop Drop: -1.58% (If BNE - Brisbane International Airport fails)
+
+========================================
+Generating the interactive map...
+C:\Users\DanIs\PycharmProjects\20Nodes\.venv\Scripts\python.exe C:\Users\DanIs\PycharmProjects\20Nodes\solutions\economic_impact_test.py 
+Building base graph...
+Loading external economic datasets...
+Calculating network topology proxies for missing data...
+Assigning Economic Weights to nodes...
+
+Calculating Weighted Economic Coverage...
+========================================
+WEIGHTED ECONOMIC IMPACT TEST
+========================================
+
+Total Network Economic Value: 1.23e+17
+
+--- 1-Hop Reach (Direct Flights) ---
+Captured Economic Value: 1.09e+17
+Weighted Global Coverage: 88.52%
+
+--- 2-Hop Reach (One Layover) ---
+Captured Economic Value: 1.22e+17
+Weighted Global Coverage: 99.26%
+
+========================================
+
+Process finished with exit code 0
+
+Betweenness
+
+C:\Users\DanIs\PycharmProjects\20Nodes\.venv\Scripts\python.exe C:\Users\DanIs\PycharmProjects\20Nodes\solutions\betweenness_solution.py 
+Building graph...
+Loaded cached centrality scores.
+Calculating Betweenness Centrality...
+
+========================================
+TOP 20 HUBS (PURE BETWEENNESS CENTRALITY)
+========================================
+
+1. ANC (Ted Stevens Anchorage International Airport)
+   Centrality Score: 0.070204
+   Total Connections: 68
+
+2. LAX (Los Angeles International Airport)
+   Centrality Score: 0.066164
+   Total Connections: 297
+
+3. CDG (Charles de Gaulle International Airport)
+   Centrality Score: 0.061703
+   Total Connections: 470
+
+4. DXB (Dubai International Airport)
+   Centrality Score: 0.059350
+   Total Connections: 370
+
+5. FRA (Frankfurt am Main Airport)
+   Centrality Score: 0.051000
+   Total Connections: 477
+
+6. PEK (Beijing Capital International Airport)
+   Centrality Score: 0.049167
+   Total Connections: 412
+
+7. ORD (Chicago O'Hare International Airport)
+   Centrality Score: 0.047430
+   Total Connections: 409
+
+8. SEA (Seattle Tacoma International Airport)
+   Centrality Score: 0.045268
+   Total Connections: 184
+
+9. AMS (Amsterdam Airport Schiphol)
+   Centrality Score: 0.042658
+   Total Connections: 463
+
+10. YYZ (Lester B. Pearson International Airport)
+   Centrality Score: 0.042527
+   Total Connections: 293
+
+11. IST (Istanbul Airport)
+   Centrality Score: 0.041219
+   Total Connections: 457
+
+12. GRU (Guarulhos - Governador André Franco Montoro International Airport)
+   Centrality Score: 0.039641
+   Total Connections: 182
+
+13. LHR (London Heathrow Airport)
+   Centrality Score: 0.038385
+   Total Connections: 342
+
+14. NRT (Narita International Airport)
+   Centrality Score: 0.035558
+   Total Connections: 206
+
+15. SYD (Sydney Kingsford Smith International Airport)
+   Centrality Score: 0.032610
+   Total Connections: 168
+
+16. SIN (Singapore Changi Airport)
+   Centrality Score: 0.031225
+   Total Connections: 250
+
+17. BNE (Brisbane International Airport)
+   Centrality Score: 0.030521
+   Total Connections: 116
+
+18. DME (Domodedovo International Airport)
+   Centrality Score: 0.029417
+   Total Connections: 378
+
+19. ATL (Hartsfield Jackson Atlanta International Airport)
+   Centrality Score: 0.029396
+   Total Connections: 433
+
+20. YUL (Montreal / Pierre Elliott Trudeau International Airport)
+   Centrality Score: 0.028025
+   Total Connections: 185
+
+========================================
+NETWORK COVERAGE EVALUATION
+========================================
+
+--- 1-Hop Reach (Direct Flights) ---
+Total Airports Reached: 1199
+Global Coverage: 35.01%
+
+--- 2-Hop Reach (One Layover) ---
+Total Airports Reached: 2958
+Global Coverage: 86.36%
+
+========================================
+ROUTING EFFICIENCY (SHORTEST PATHS)
+========================================
+
+Average Unconstrained Path: 4.08 flights
+Average Hub-Constrained Path: 4.20 flights
+Efficiency Penalty (Delta): +0.12 flights per trip
+
+========================================
+========================================
+NETWORK RESILIENCE (FAULT TOLERANCE)
+========================================
+
+Base 1-Hop Coverage: 35.01%
+Worst-Case 1-Hop Drop: -2.69% (If PEK - Beijing Capital International Airport fails)
+
+Base 2-Hop Coverage: 86.36%
+Worst-Case 2-Hop Drop: -2.13% (If ANC - Ted Stevens Anchorage International Airport fails)
+
+========================================
+Generating the interactive map...
+Success! Map saved as 'outputs/betweenness_hubs_map.html'.
+
+Results successfully saved to 'outputs/betweenness_hubs.pkl'.
+
+Process finished with exit code 0
+C:\Users\DanIs\PycharmProjects\20Nodes\.venv\Scripts\python.exe C:\Users\DanIs\PycharmProjects\20Nodes\solutions\economic_impact_test.py 
+Building base graph...
+Loading external economic datasets...
+Calculating network topology proxies for missing data...
+Assigning Economic Weights to nodes...
+
+Calculating Weighted Economic Coverage...
+========================================
+WEIGHTED ECONOMIC IMPACT TEST
+========================================
+
+Total Network Economic Value: 1.23e+17
+
+--- 1-Hop Reach (Direct Flights) ---
+Captured Economic Value: 1.10e+17
+Weighted Global Coverage: 89.03%
+
+--- 2-Hop Reach (One Layover) ---
+Captured Economic Value: 1.22e+17
+Weighted Global Coverage: 99.11%
+
+========================================
+
+Process finished with exit code 0
+
+
+
+
+Penalized Betweenness
+C:\Users\DanIs\PycharmProjects\20Nodes\.venv\Scripts\python.exe C:\Users\DanIs\PycharmProjects\20Nodes\solutions\penalized_betweenness.py 
+Building graph...
+Loaded cached centrality scores.
+========================================
+NETWORK COVERAGE EVALUATION
+========================================
+
+--- 1-Hop Reach (Direct Flights) ---
+Total Airports Reached: 1158
+Global Coverage: 33.81%
+
+--- 2-Hop Reach (One Layover) ---
+Total Airports Reached: 2917
+Global Coverage: 85.17%
+
+========================================
+========================================
+ROUTING EFFICIENCY (SHORTEST PATHS)
+========================================
+
+Average Unconstrained Path: 4.08 flights
+Average Hub-Constrained Path: 4.28 flights
+Efficiency Penalty (Delta): +0.20 flights per trip
+
+========================================
+========================================
+NETWORK RESILIENCE (FAULT TOLERANCE)
+========================================
+
+Base 1-Hop Coverage: 33.81%
+Worst-Case 1-Hop Drop: -2.92% (If ORD - Chicago O'Hare International Airport fails)
+
+Base 2-Hop Coverage: 85.17%
+Worst-Case 2-Hop Drop: -2.92% (If ANC - Ted Stevens Anchorage International Airport fails)
+
+========================================
+Generating the interactive map...
+C:\Users\DanIs\PycharmProjects\20Nodes\.venv\Scripts\python.exe C:\Users\DanIs\PycharmProjects\20Nodes\solutions\economic_impact_test.py 
+Building base graph...
+Loading external economic datasets...
+Calculating network topology proxies for missing data...
+Assigning Economic Weights to nodes...
+
+Calculating Weighted Economic Coverage...
+========================================
+WEIGHTED ECONOMIC IMPACT TEST
+========================================
+
+Total Network Economic Value: 1.23e+17
+
+--- 1-Hop Reach (Direct Flights) ---
+Captured Economic Value: 1.05e+17
+Weighted Global Coverage: 84.94%
+
+--- 2-Hop Reach (One Layover) ---
+Captured Economic Value: 1.22e+17
+Weighted Global Coverage: 98.82%
+
+========================================
+
+Process finished with exit code 0
+
+Degree Centrality
+C:\Users\DanIs\PycharmProjects\20Nodes\.venv\Scripts\python.exe C:\Users\DanIs\PycharmProjects\20Nodes\solutions\degree_solution.py 
+Building graph...
+Loaded cached centrality scores.
+Calculating Degree Centrality...
+
+========================================
+TOP 20 HUBS (PURE DEGREE CENTRALITY)
+========================================
+
+1. FRA (Frankfurt am Main Airport)
+   Centrality Score: 0.139311
+   Total Connections: 477
+
+2. CDG (Charles de Gaulle International Airport)
+   Centrality Score: 0.137266
+   Total Connections: 470
+
+3. AMS (Amsterdam Airport Schiphol)
+   Centrality Score: 0.135222
+   Total Connections: 463
+
+4. IST (Istanbul Airport)
+   Centrality Score: 0.133470
+   Total Connections: 457
+
+5. ATL (Hartsfield Jackson Atlanta International Airport)
+   Centrality Score: 0.126460
+   Total Connections: 433
+
+6. PEK (Beijing Capital International Airport)
+   Centrality Score: 0.120327
+   Total Connections: 412
+
+7. ORD (Chicago O'Hare International Airport)
+   Centrality Score: 0.119451
+   Total Connections: 409
+
+8. MUC (Munich Airport)
+   Centrality Score: 0.110981
+   Total Connections: 380
+
+9. DME (Domodedovo International Airport)
+   Centrality Score: 0.110397
+   Total Connections: 378
+
+10. DFW (Dallas Fort Worth International Airport)
+   Centrality Score: 0.108645
+   Total Connections: 372
+
+11. DXB (Dubai International Airport)
+   Centrality Score: 0.108061
+   Total Connections: 370
+
+12. LHR (London Heathrow Airport)
+   Centrality Score: 0.099883
+   Total Connections: 342
+
+13. DEN (Denver International Airport)
+   Centrality Score: 0.098423
+   Total Connections: 337
+
+14. IAH (George Bush Intercontinental Houston Airport)
+   Centrality Score: 0.098423
+   Total Connections: 337
+
+15. LGW (London Gatwick Airport)
+   Centrality Score: 0.096379
+   Total Connections: 330
+
+16. BCN (Barcelona International Airport)
+   Centrality Score: 0.095210
+   Total Connections: 326
+
+17. JFK (John F Kennedy International Airport)
+   Centrality Score: 0.094042
+   Total Connections: 322
+
+18. FCO (Leonardo da Vinci–Fiumicino Airport)
+   Centrality Score: 0.092290
+   Total Connections: 316
+
+19. MAD (Adolfo Suárez Madrid–Barajas Airport)
+   Centrality Score: 0.091706
+   Total Connections: 314
+
+20. PVG (Shanghai Pudong International Airport)
+   Centrality Score: 0.089077
+   Total Connections: 305
+
+========================================
+NETWORK COVERAGE EVALUATION
+========================================
+
+--- 1-Hop Reach (Direct Flights) ---
+Total Airports Reached: 1122
+Global Coverage: 32.76%
+
+--- 2-Hop Reach (One Layover) ---
+Total Airports Reached: 2620
+Global Coverage: 76.50%
+
+========================================
+========================================
+ROUTING EFFICIENCY (SHORTEST PATHS)
+========================================
+
+Average Unconstrained Path: 4.08 flights
+Average Hub-Constrained Path: 4.26 flights
+Efficiency Penalty (Delta): +0.19 flights per trip
+
+========================================
+========================================
+NETWORK RESILIENCE (FAULT TOLERANCE)
+========================================
+
+Base 1-Hop Coverage: 32.76%
+Worst-Case 1-Hop Drop: -2.39% (If DME - Domodedovo International Airport fails)
+
+Base 2-Hop Coverage: 76.50%
+Worst-Case 2-Hop Drop: -1.05% (If DXB - Dubai International Airport fails)
+
+========================================
+Generating the interactive map...
+C:\Users\DanIs\PycharmProjects\20Nodes\.venv\Scripts\python.exe C:\Users\DanIs\PycharmProjects\20Nodes\solutions\economic_impact_test.py 
+Building base graph...
+Loading external economic datasets...
+Calculating network topology proxies for missing data...
+Assigning Economic Weights to nodes...
+
+Calculating Weighted Economic Coverage...
+========================================
+WEIGHTED ECONOMIC IMPACT TEST
+========================================
+
+Total Network Economic Value: 1.23e+17
+
+--- 1-Hop Reach (Direct Flights) ---
+Captured Economic Value: 1.10e+17
+Weighted Global Coverage: 88.86%
+
+--- 2-Hop Reach (One Layover) ---
+Captured Economic Value: 1.20e+17
+Weighted Global Coverage: 97.34%
+
+========================================
+
+Process finished with exit code 0
+
+Pagerank
+
+C:\Users\DanIs\PycharmProjects\20Nodes\.venv\Scripts\python.exe C:\Users\DanIs\PycharmProjects\20Nodes\solutions\page_rank_solution.py 
+Building graph...
+Loaded cached centrality scores.
+
+========================================
+TOP 20 HUBS (PURE PAGERANK CENTRALITY)
+========================================
+
+1. ATL (Hartsfield Jackson Atlanta International Airport)
+   Centrality Score: 0.004666
+   Total Connections: 433
+
+2. IST (Istanbul Airport)
+   Centrality Score: 0.004388
+   Total Connections: 457
+
+3. ORD (Chicago O'Hare International Airport)
+   Centrality Score: 0.004275
+   Total Connections: 409
+
+4. DEN (Denver International Airport)
+   Centrality Score: 0.004251
+   Total Connections: 337
+
+5. DFW (Dallas Fort Worth International Airport)
+   Centrality Score: 0.004180
+   Total Connections: 372
+
+6. DME (Domodedovo International Airport)
+   Centrality Score: 0.004110
+   Total Connections: 378
+
+7. CDG (Charles de Gaulle International Airport)
+   Centrality Score: 0.003941
+   Total Connections: 470
+
+8. FRA (Frankfurt am Main Airport)
+   Centrality Score: 0.003830
+   Total Connections: 477
+
+9. PEK (Beijing Capital International Airport)
+   Centrality Score: 0.003811
+   Total Connections: 412
+
+10. DXB (Dubai International Airport)
+   Centrality Score: 0.003645
+   Total Connections: 370
+
+11. AMS (Amsterdam Airport Schiphol)
+   Centrality Score: 0.003627
+   Total Connections: 463
+
+12. IAH (George Bush Intercontinental Houston Airport)
+   Centrality Score: 0.003522
+   Total Connections: 337
+
+13. LAX (Los Angeles International Airport)
+   Centrality Score: 0.003341
+   Total Connections: 297
+
+14. SYD (Sydney Kingsford Smith International Airport)
+   Centrality Score: 0.003157
+   Total Connections: 168
+
+15. YYZ (Lester B. Pearson International Airport)
+   Centrality Score: 0.003028
+   Total Connections: 293
+
+16. JFK (John F Kennedy International Airport)
+   Centrality Score: 0.003020
+   Total Connections: 322
+
+17. BOG (El Dorado International Airport)
+   Centrality Score: 0.002899
+   Total Connections: 148
+
+18. PVG (Shanghai Pudong International Airport)
+   Centrality Score: 0.002898
+   Total Connections: 305
+
+19. LHR (London Heathrow Airport)
+   Centrality Score: 0.002889
+   Total Connections: 342
+
+20. MSP (Minneapolis-St Paul International/Wold-Chamberlain Airport)
+   Centrality Score: 0.002878
+   Total Connections: 260
+
+========================================
+NETWORK COVERAGE EVALUATION
+========================================
+
+--- 1-Hop Reach (Direct Flights) ---
+Total Airports Reached: 1198
+Global Coverage: 34.98%
+
+--- 2-Hop Reach (One Layover) ---
+Total Airports Reached: 2724
+Global Coverage: 79.53%
+
+========================================
+========================================
+ROUTING EFFICIENCY (SHORTEST PATHS)
+========================================
+
+Average Unconstrained Path: 4.08 flights
+Average Hub-Constrained Path: 4.24 flights
+Efficiency Penalty (Delta): +0.16 flights per trip
+
+========================================
+========================================
+NETWORK RESILIENCE (FAULT TOLERANCE)
+========================================
+
+Base 1-Hop Coverage: 34.98%
+Worst-Case 1-Hop Drop: -2.45% (If DME - Domodedovo International Airport fails)
+
+Base 2-Hop Coverage: 79.53%
+Worst-Case 2-Hop Drop: -1.81% (If SYD - Sydney Kingsford Smith International Airport fails)
+
+========================================
+Generating the interactive map...
+C:\Users\DanIs\PycharmProjects\20Nodes\.venv\Scripts\python.exe C:\Users\DanIs\PycharmProjects\20Nodes\solutions\economic_impact_test.py 
+Building base graph...
+Loading external economic datasets...
+Calculating network topology proxies for missing data...
+Assigning Economic Weights to nodes...
+
+Calculating Weighted Economic Coverage...
+========================================
+WEIGHTED ECONOMIC IMPACT TEST
+========================================
+
+Total Network Economic Value: 1.23e+17
+
+--- 1-Hop Reach (Direct Flights) ---
+Captured Economic Value: 1.10e+17
+Weighted Global Coverage: 88.99%
+
+--- 2-Hop Reach (One Layover) ---
+Captured Economic Value: 1.20e+17
+Weighted Global Coverage: 97.39%
+
+========================================
+
+Process finished with exit code 0

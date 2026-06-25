@@ -1,0 +1,353 @@
+,rank,year,airport,"code
+(iata/icao)",location,country,"total
+passengers"
+1,1,2016,Hartsfield�Jackson Atlanta International Airport,ATL/KATL,"Atlanta, Georgia",United States,104171935
+2,2,2016,Beijing Capital International Airport,PEK/ZBAA,"Chaoyang-Shunyi, Beijing",China,94393454
+3,3,2016,Dubai International Airport,DXB/OMDB,"Garhoud, Dubai",United Arab Emirates,83654250
+4,4,2016,Los Angeles International Airport,LAX/KLAX,"Los Angeles, California",United States,80921527
+5,5,2016,Tokyo International Airport,HND/RJTT,"Ota, Tokyo",Japan,79699762
+6,6,2016,O'Hare International Airport,ORD/KORD,"Chicago, Illinois",United States,78327479
+7,7,2016,Heathrow Airport,LHR/EGLL,"Hillingdon, London",United Kingdom,75715474
+8,8,2016,Hong Kong International Airport,HKG/VHHH,"Chek Lap Kok, Hong Kong",China,70314462
+9,9,2016,Shanghai Pudong International Airport,PVG/ZSPD,"Pudong, Shanghai",China,66002414
+10,10,2016,Charles de Gaulle Airport,CDG/LFPG,"Paris (Roissy-en-France), �le-de-France",France,65933145
+11,11,2016,Dallas/Fort Worth International Airport,DFW/KDFW,"Dallas-Fort Worth, Texas",United States,65670697
+12,12,2016,Amsterdam Airport Schiphol,AMS/EHAM,"Haarlemmermeer, North Holland",The Netherlands,63625534
+13,13,2016,Frankfurt Airport,FRA/EDDF,"Frankfurt, Hesse",Germany,60786937
+14,14,2016,Istanbul Atat�rk Airport,IST/LTBA,"Yesilk�y, Istanbul",Turkey,60248741
+15,15,2016,Guangzhou Baiyun International Airport,CAN/ZGGG,"Baiyun-Huadu, Guangzhou, Guangdong",China,59732147
+16,16,2016,John F. Kennedy International Airport,JFK/KJFK,"Queens, New York City, New York",United States,58813103
+17,17,2016,Singapore Changi Airport,SIN/WSSS,"Changi, Singapore",Singapore,58698000
+18,18,2016,Denver International Airport,DEN/KDEN,"Denver, Colorado",United States,58266515
+19,19,2016,Seoul Incheon International Airport,ICN/RKSI,Incheon,Republic of Korea,57849814
+20,20,2016,Suvarnabhumi Airport,BKK/VTBS,"Bang Phli, Samut Prakan",Thailand,55892428
+21,21,2016,Indira Gandhi International Airport,DEL/VIDP,Delhi,India,55631385
+22,22,2016,Soekarno�Hatta International Airport,CGK/WIII,"Benda, Tangerang, Banten",Indonesia,54969536
+23,23,2016,San Francisco International Airport,SFO/KSFO,"San Mateo County, California",United States,53099282
+24,24,2016,Kuala Lumpur International Airport,KUL/WMKK,"Sepang, Selangor",Malaysia,52640043
+25,25,2016,Madrid Barajas Airport,MAD/LEMD,"Barajas, Madrid",Spain,50397928
+26,26,2016,McCarran International Airport,LAS/KLAS,"Las Vegas, Nevada",United States,47496614
+27,27,2016,Chengdu Shuangliu International Airport,CTU/ZUUU,"Shuangliu-Wuhou, Chengdu, Sichuan",China,46039137
+28,28,2016,Seattle-Tacoma International Airport,SEA/KSEA,"SeaTac, Washington",United States,45736700
+29,29,2016,Chhatrapati Shivaji International Airport,BOM/VABB,"Mumbai, Maharashtra",India,44680555
+30,30,2016,Miami International Airport,MIA/KMIA,"Miami-Dade County, Florida",United States,44584603
+31,31,2016,Charlotte Douglas International Airport,CLT/KCLT,"Charlotte, North Carolina",United States,44422022
+32,32,2016,Toronto Pearson International Airport,YYZ/CYYZ,"Mississauga, Ontario",Canada,44335198
+33,33,2016,Barcelona�El Prat Airport,BCN/LEBL,"El Prat, Catalonia",Spain,44131031
+34,34,2016,Phoenix Sky Harbor International Airport,PHX/KPHX,"Phoenix, Arizona",United States,43302381
+35,35,2016,Gatwick Airport,LGW/EGKK,"Crawley, West Sussex",United Kingdom,43136795
+36,36,2016,Taiwan Taoyuan International Airport,TPE/RCTP,"Dayuan, Taoyuan",Taiwan,42296322
+37,37,2016,Munich Airport,MUC/EDDM,"Freising, Bavaria",Germany,42261309
+38,38,2016,Sydney Kingsford-Smith Airport,SYD/YSSY,"Mascot, Sydney, New South Wales",Australia,41985810
+39,39,2016,Kunming Changshui International Airport,KMG/ZPPP,"Guandu, Kunming, Yunnan",China,41980515
+40,40,2016,Shenzhen Bao'an International Airport,SZX/ZGSZ,"Bao'an, Shenzhen, Guangdong",China,41975090
+41,41,2016,Orlando International Airport,MCO/KMCO,"Orlando, Florida",United States,41923399
+42,42,2016,Leonardo da Vinci�Fiumicino Airport,FCO/LIRF,"Fiumicino, Lazio",Italy,41738662
+43,43,2016,George Bush Intercontinental Airport,IAH/KIAH,"Houston, Texas",United States,41622594
+44,44,2016,Benito Ju�rez International Airport,MEX/MMMX,"Venustiano Carranza, Mexico City",Mexico,41410254
+45,45,2016,Shanghai Hongqiao International Airport,SHA/ZSSS,"Changning-Minhang, Shanghai",China,40460135
+46,46,2016,Newark Liberty International Airport,EWR/KEWR,"Newark, New Jersey",United States,40289969
+47,47,2016,Ninoy Aquino International Airport,MNL/RPLL,"Pasay/Para�aque, Metro Manila",Philippines,39534991
+48,48,2016,Narita International Airport,NRT/RJAA,"Narita, Chiba",Japan,39000563
+49,49,2016,Minneapolis/St Paul International Airport,MSP/KMSP,"St. Paul, Minnesota",United States,37413728
+50,50,2016,Hamad International Airport,DOH/OTHH,Doha,Qatar,37283987
+51,1,2015,Hartsfield�Jackson Atlanta International Airport,ATL/KATL,"Atlanta, Georgia",United States,101491106
+52,2,2015,Beijing Capital International Airport,PEK/ZBAA,"Chaoyang-Shunyi, Beijing",China,89938628
+53,3,2015,Dubai International Airport,DXB/OMDB,"Garhoud, Dubai",United Arab Emirates,78014841
+54,4,2015,O'Hare International Airport,ORD/KORD,"Chicago, Illinois",United States,76942493
+55,5,2015,Tokyo Haneda Airport,HND/RJTT,"Ota, Tokyo",Japan,75316718
+56,6,2015,London Heathrow Airport,LHR/EGLL,"Hillingdon, London",United Kingdom,74989795
+57,7,2015,Los Angeles International Airport,LAX/KLAX,"Los Angeles, California",United States,74937004
+58,8,2015,Hong Kong International Airport,HKG/VHHH,"Chek Lap Kok, Hong Kong",China,68283407
+59,9,2015,Paris-Charles de Gaulle Airport,CDG/LFPG,"Roissy-en-France, �le-de-France",France,65766986
+60,10,2015,Dallas/Fort Worth International Airport,DFW/KDFW,"Dallas-Fort Worth, Texas",United States,65512163
+61,11,2015,Istanbul Atat�rk Airport,IST/LTBA,"Yesilk�y, Istanbul",Turkey,61836781
+62,12,2015,Frankfurt Airport,FRA/EDDF,"Frankfurt, Hesse",Germany,61032022
+63,13,2015,Shanghai Pudong International Airport,PVG/ZSPD,"Pudong, Shanghai",China,60053387
+64,14,2015,Amsterdam Airport Schiphol,AMS/EHAM,"Haarlemmermeer, North Holland",The Netherlands,58284864
+65,15,2015,John F. Kennedy International Airport,JFK/KJFK,"Queens, New York",United States,56827154
+66,16,2015,Singapore Changi Airport,SIN/WSSS,Changi,Singapore,55449000
+67,17,2015,Guangzhou Baiyun International Airport,CAN/ZGGG,"Baiyun-Huadu, Guangzhou, Guangdong",China,55201915
+68,18,2015,Soekarno-Hatta International Airport,CGK/WIII,"Tangerang, Banten",Indonesia,54053905
+69,19,2015,Denver International Airport,DEN/KDEN,"Denver, Colorado",United States,54014502
+70,20,2015,Suvarnabhumi Airport,BKK/VTBS,"Bang Phli, Samut Prakan",Thailand,52808013
+71,21,2015,San Francisco International Airport,SFO/KSFO,"San Mateo County, California",United States,50057887
+72,22,2015,Seoul Incheon International Airport,ICN/RKSI,Incheon,Republic of Korea,49412750
+73,23,2015,Kuala Lumpur International Airport,KUL/WMKK,"Sepang, Selangor",Malaysia,48938424
+74,24,2015,Madrid Barajas Airport,MAD/LEMD,"Barajas, Madrid",Spain,46779554
+75,25,2015,Indira Gandhi International Airport,DEL/VIDP,Delhi,India,45981773
+76,26,2015,McCarran International Airport,LAS/KLAS,"Las Vegas, Nevada",United States,45356580
+77,27,2015,Charlotte Douglas International Airport,CLT/KCLT,"Charlotte, North Carolina",United States,44876627
+78,28,2015,Miami International Airport,MIA/KMIA,"Miami-Dade County, Florida",United States,44350247
+79,29,2015,Phoenix Sky Harbor International Airport,PHX/KPHX,"Phoenix, Arizona",United States,44003840
+80,30,2015,George Bush Intercontinental Airport,IAH/KIAH,"Houston, Texas",United States,43023224
+81,31,2015,Seattle-Tacoma International Airport,SEA/KSEA,"SeaTac, Washington",United States,42340461
+82,32,2015,Chengdu Shuangliu International Airport,CTU/ZUUU,"Shuangliu-Wuhou, Chengdu, Sichuan",China,42244842
+83,33,2015,Toronto Pearson International Airport,YYZ/CYYZ,"Mississauga, Ontario",Canada,41036847
+84,34,2015,Munich Airport,MUC/EDDM,"Freising, Bavaria",Germany,40981522
+85,35,2015,Chhatrapati Shivaji International Airport,BOM/VABB,"Mumbai, Maharashtra",India,40637377
+86,36,2015,Leonardo da Vinci�Fiumicino Airport,FCO/LIRF,"Fiumicino, Lazio",Italy,40422156
+87,37,2015,London Gatwick Airport,LGW/EGKK,"Crawley, West Sussex",United Kingdom,40271343
+88,38,2015,Sydney Kingsford-Smith Airport,SYD/YSSY,"Mascot, Sydney, New South Wales",Australia,39914103
+89,39,2015,Shenzhen Bao'an International Airport,SZX/ZGSZ,"Bao'an, Shenzhen, Guangdong",China,39721619
+90,40,2015,Barcelona�El Prat Airport,BCN/LEBL,Barcelona,Spain,39674095
+91,41,2015,S�o Paulo-Guarulhos International Airport,GRU/SBGR,"Guarulhos, S�o Paulo",Brazil,39213865
+92,42,2015,Shanghai Hongqiao International Airport,SHA/ZSSS,"Changning-Minhang, Shanghai",China,39090699
+93,43,2015,Orlando International Airport,MCO/KMCO,"Orlando, Florida",United States,38727749
+94,44,2015,Taiwan Taoyuan International Airport,TPE/RCTP,"Dayuan, Taoyuan",Taiwan,38473333
+95,45,2015,Benito Ju�rez International Airport,MEX/MMMX,"Venustiano Carranza, Mexico City",Mexico,38433288
+96,46,2015,Kunming Changshui International Airport,KMG/ZPPP,"Guandu, Kunming, Yunnan",China,37523345
+97,47,2015,Newark Liberty International Airport,EWR/KEWR,"Newark, New Jersey",United States,37494704
+98,48,2015,Narita International Airport,NRT/RJAA,"Narita, Chiba",Japan,37268307
+99,49,2015,Ninoy Aquino International Airport,MNL/RPLL,"Pasay/Para�aque, Metro Manila",Philippines,36583459
+100,50,2015,Minneapolis/St Paul International Airport,MSP/KMSP,"St. Paul, Minnesota",United States,36556281
+101,1,2014,Hartsfield�Jackson Atlanta International Airport,ATL/KATL,"Atlanta, Georgia",United States,96178899
+102,2,2014,Beijing Capital International Airport,PEK/ZBAA,"Chaoyang-Shunyi, Beijing",China,86128270
+103,3,2014,London Heathrow Airport,LHR/EGLL,"Hillingdon, London",United Kingdom,73408489
+104,4,2014,Tokyo Haneda Airport,HND/RJTT,"Ota, Tokyo",Japan,72826565
+105,5,2014,Los Angeles International Airport,LAX/KLAX,"Los Angeles, California",United States,70663265
+106,6,2014,Dubai International Airport,DXB/OMDB,"Garhoud, Dubai",United Arab Emirates,70475636
+107,7,2014,O'Hare International Airport,ORD/KORD,"Chicago, Illinois",United States,69999010
+108,8,2014,Paris-Charles de Gaulle Airport,CDG/LFPG,"Roissy-en-France, �le-de-France",France,63813756
+109,9,2014,Dallas/Fort Worth International Airport,DFW/KDFW,"Dallas-Fort Worth, Texas",United States,63554402
+110,10,2014,Hong Kong International Airport,HKG/VHHH,"Chek Lap Kok, Hong Kong",China,63121786
+111,11,2014,Frankfurt Airport,FRA/EDDF,"Frankfurt, Hesse",Germany,59566132
+112,12,2014,Soekarno-Hatta International Airport,CGK/WIII,"Cengkareng, Banten",Indonesia,57221169
+113,13,2014,Istanbul Atat�rk Airport,IST/LTBA,Istanbul,Turkey,56767108
+114,14,2014,Amsterdam Airport Schiphol,AMS/EHAM,"Haarlemmermeer, North Holland",The Netherlands,54978023
+115,15,2014,Guangzhou Baiyun International Airport,CAN/ZGGG,"Baiyun-Huadu, Guangzhou, Guangdong",China,54780346
+116,16,2014,Singapore Changi Airport,SIN/WSSS,Changi,Singapore,54093000
+117,17,2014,Denver International Airport,DEN/KDEN,"Denver, Colorado",United States,53472514
+118,18,2014,John F. Kennedy International Airport,JFK/KJFK,"Queens, New York, New York",United States,53254533
+119,19,2014,Shanghai Pudong International Airport,PVG/ZSPD,"Pudong, Shanghai",China,51687894
+120,20,2014,Kuala Lumpur International Airport,KUL/WMKK,"Sepang, Selangor",Malaysia,48930409
+121,21,2014,San Francisco International Airport,SFO/KSFO,"San Mateo County, California",United States,47114631
+122,22,2014,Suvarnabhumi Airport,BKK/VTBS,"Bang Phli, Samut Prakan",Thailand,46423352
+123,23,2014,Seoul Incheon International Airport,ICN/RKSI,Incheon,Republic of Korea,45662322
+124,24,2014,Charlotte Douglas International Airport,CLT/KCLT,"Charlotte, North Carolina",United States,44279504
+125,25,2014,McCarran International Airport,LAS/KLAS,"Las Vegas, Nevada",United States,42869517
+126,26,2014,Phoenix Sky Harbor International Airport,PHX/KPHX,"Phoenix, Arizona",United States,42125212
+127,27,2014,Madrid Barajas Airport,MAD/LEMD,"Barajas, Madrid",Spain,41822863
+128,28,2014,George Bush Intercontinental Airport,IAH/KIAH,"Houston, Texas",United States,41239700
+129,29,2014,Miami International Airport,MIA/KMIA,"Miami-Dade County, Florida",United States,40941879
+130,30,2014,S�o Paulo-Guarulhos International Airport,GRU/SBGR,"Guarulhos, S�o Paulo",Brazil,39765714
+131,31,2014,Indira Gandhi International Airport,DEL/VIDP,Delhi,India,39752819
+132,32,2014,Munich Airport,MUC/EDDM,"Freising, Bavaria",Germany,39700515
+133,33,2014,Sydney Kingsford-Smith Airport,SYD/YSSY,"Mascot, Sydney, New South Wales",Australia,38863380
+134,34,2014,Toronto Pearson International Airport,YYZ/CYYZ,"Mississauga, Ontario",Canada,38569088
+135,35,2014,Leonardo da Vinci�Fiumicino Airport,FCO/LIRF,"Fiumicino, Lazio",Italy,38506467
+136,36,2014,London Gatwick Airport,LGW/EGKK,"Crawley, West Sussex",United Kingdom,38105747
+137,37,2014,Shanghai Hongqiao International Airport,SHA/ZSSS,"Changning-Minhang, Shanghai",China,37971135
+138,38,2014,Chengdu Shuangliu International Airport,CTU/ZUUU,"Shuangliu-Wuhou, Chengdu, Sichuan",China,37712357
+139,39,2014,Barcelona�El Prat Airport,BCN/LEBL,Barcelona,Spain,37540326
+140,40,2014,Seattle-Tacoma International Airport,SEA/KSEA,"SeaTac, Washington",United States,37497941
+141,41,2014,Shenzhen Bao'an International Airport,SZX/ZGSZ,"Bao'an, Shenzhen, Guangdong",China,36272701
+142,42,2014,Taiwan Taoyuan International Airport,TPE/RCTP,"Dayuan, Taoyuan",Taiwan,35804465
+143,43,2014,Orlando International Airport,MCO/KMCO,"Orlando, Florida",United States,35714091
+144,44,2014,Newark Liberty International Airport,EWR/KEWR,"Newark, New Jersey",United States,35610759
+145,45,2014,Narita International Airport,NRT/RJAA,"Narita, Chiba",Japan,35535206
+146,46,2014,Minneapolis/St Paul International Airport,MSP/KMSP,"St. Paul, Minnesota",United States,35147083
+147,47,2014,Chhatrapati Shivaji International Airport,BOM/VABB,"Mumbai, Maharashtra",India,34993738
+148,48,2014,Benito Ju�rez International Airport,MEX/MMMX,"Venustiano Carranza, Mexico City",Mexico,34255739
+149,49,2014,Ninoy Aquino International Airport,MNL/RPLL,"Pasay/Para�aque, Metro Manila",Philippines,34015169
+150,50,2014,Domodedovo International Airport,DME/UUDD,"Domodedovo, Moscow Oblast",Russia,33108047
+151,1,2013,Hartsfield�Jackson Atlanta International Airport,ATL/KATL,"Atlanta, Georgia",United States,94430785
+152,2,2013,Beijing Capital International Airport,PEK/ZBAA,"Chaoyang-Shunyi, Beijing",China,83712355
+153,3,2013,Heathrow Airport,LHR/EGLL,"Hillingdon, London",United Kingdom,72368030
+154,4,2013,Tokyo Haneda Airport,HND/RJTT,"Ota, Tokyo",Japan,68906636
+155,5,2013,O'Hare International Airport,ORD/KORD,"Chicago, Illinois",United States,66883271
+156,6,2013,Los Angeles International Airport,LAX/KLAX,"Los Angeles, California",United States,66702252
+157,7,2013,Dubai International Airport,DXB/OMDB,"Garhoud, Dubai",United Arab Emirates,66431533
+158,8,2013,Paris-Charles de Gaulle Airport,CDG/LFPG,"Roissy-en-France, �le-de-France",France,62052917
+159,9,2013,Dallas/Fort Worth International Airport,DFW/KDFW,"Dallas-Fort Worth, Texas",United States,60436266
+160,10,2013,Soekarno-Hatta International Airport,CGK/WIII,"Cengkareng, Tangerang, Banten",Indonesia,59701543
+161,11,2013,Hong Kong International Airport,HKG/VHHH,"Chek Lap Kok, Hong Kong",China,59609414
+162,12,2013,Frankfurt Airport,FRA/EDDF,"Frankfurt, Hesse",Germany,58036948
+163,13,2013,Singapore Changi Airport,SIN/WSSS,Changi,Singapore,53726087
+164,14,2013,Amsterdam Schiphol Airport,AMS/EHAM,"Haarlemmermeer, North Holland",Netherlands,52569250
+165,15,2013,Denver International Airport,DEN/KDEN,"Denver, Colorado",United States,52556359
+166,16,2013,Guangzhou Baiyun International Airport,CAN/ZGGG,"Baiyun-Huadu, Guangzhou, Guangdong",China,52450262
+167,17,2013,Suvarnabhumi Airport,BKK/VTBS,"Bang Phli, Samut Prakan",Thailand,51363451
+168,18,2013,Atat�rk International Airport,IST/LTBA,Istanbul,Turkey,51172626
+169,19,2013,John F. Kennedy International Airport,JFK/KJFK,"Queens, New York, New York",United States,50413204
+170,20,2013,Kuala Lumpur International Airport,KUL/WMKK,"Sepang, Selangor",Malaysia,47498157
+171,21,2013,Shanghai Pudong International Airport,PVG/ZSPD,"Pudong, Shanghai",China,47189849
+172,22,2013,San Francisco International Airport,SFO/KSFO,"San Mateo County, California",United States,44944201
+173,23,2013,Charlotte Douglas International Airport,CLT/KCLT,"Charlotte, North Carolina",United States,43456310
+174,24,2013,McCarran International Airport,LAS/KLAS,"Las Vegas, Nevada",United States,41856787
+175,25,2013,Seoul Incheon International Airport,ICN/RKSI,Incheon,Republic of Korea,41679758
+176,26,2013,Miami International Airport,MIA/KMIA,"Miami-Dade County, Florida",United States,40563071
+177,27,2013,Phoenix Sky Harbor International Airport,PHX/KPHX,"Phoenix, Arizona",United States,40318451
+178,28,2013,George Bush Intercontinental Airport,IAH/KIAH,"Houston, Texas",United States,39865325
+179,29,2013,Madrid Barajas Airport,MAD/LEMD,"Barajas, Madrid",Spain,39729027
+180,30,2013,Munich Airport,MUC/EDDM,"Freising, Bavaria",Germany,38672644
+181,31,2013,Sydney Kingsford-Smith Airport,SYD/YSSY,"Sydney, New South Wales",Australia,38254039
+182,32,2013,Indira Gandhi International Airport,DEL/VIDP,Delhi,India,36712455
+183,33,2013,S�o Paulo-Guarulhos International Airport,GRU/SBGR,"Guarulhos, S�o Paulo",Brazil,36460923
+184,34,2013,Leonardo da Vinci�Fiumicino Airport,FCO/LIRF,"Fiumicino, Lazio",Italy,36165762
+185,35,2013,Toronto Pearson International Airport,YYZ/CYYZ,"Mississauga, Ontario",Canada,36037962
+186,36,2013,Shanghai Hongqiao International Airport,SHA/ZSSS,"Changning-Minhang, Shanghai",China,35599643
+187,37,2013,London Gatwick Airport,LGW/EGKK,"Crawley, West Sussex",United Kingdom,35448590
+188,38,2013,Narita International Airport,NRT/RJAA,"Narita, Chiba",Japan,35341341
+189,39,2013,Barcelona�El Prat Airport,BCN/LEBL,Barcelona,Spain,35210735
+190,40,2013,Newark Liberty International Airport,EWR/KEWR,"Newark, New Jersey",United States,35016236
+191,41,2013,Orlando International Airport,MCO/KMCO,"Orlando, Florida",United States,34973645
+192,42,2013,Seattle-Tacoma International Airport,SEA/KSEA,"SeaTac, Washington",United States,34824281
+193,43,2013,Minneapolis/St Paul International Airport,MSP/KMSP,"St. Paul, Minnesota",United States,33870693
+194,44,2013,Chengdu Shuangliu International Airport,CTU/ZUUU,"Shuangliu-Wuhou, Chengdu, Sichuan",China,33445817
+195,45,2013,Ninoy Aquino International Airport,MNL/RPLL,"Pasay/Para�aque, Metro Manila",Philippines,32856597
+196,46,2013,Detroit Metropolitan Wayne County Airport,DTW/KDTW,"Detroit, Michigan",United States,32389544
+197,47,2013,Shenzhen Bao'an International Airport,SZX/ZGSZ,"Bao'an, Shenzhen, Guangdong",China,32268457
+198,48,2013,Chhatrapati Shivaji International Airport,BOM/VABB,"Mumbai, Maharashtra",India,31940026
+199,49,2013,Benito Ju�rez International Airport,MEX/MMMX,"Venustiano Carranza, Mexico City",Mexico,31534638
+200,50,2013,Domodedovo International Airport,DME/UUDD,"Domodedovo, Moscow Oblast",Russia,30765078
+201,1,2012,Hartsfield�Jackson Atlanta International Airport,ATL/KATL,"Atlanta, Georgia",United States,94956643
+202,2,2012,Beijing Capital International Airport,PEK/ZBAA,"Chaoyang-Shunyi, Beijing",China,81929359
+203,3,2012,London Heathrow Airport,LHR/EGLL,"Hillingdon, London",United Kingdom,70037417
+204,4,2012,Tokyo International Airport,HND/RJTT,"Ota, Tokyo",Japan,67788722
+205,5,2012,O'Hare International Airport,ORD/KORD,"Chicago, Illinois",United States,66834931
+206,6,2012,Los Angeles International Airport,LAX/KLAX,"Los Angeles, California",United States,63688121
+207,7,2012,Paris-Charles de Gaulle Airport,CDG/LFPG,"Roissy-en-France, �le-de-France",France,61611934
+208,8,2012,Dallas-Fort Worth International Airport,DFW/KDFW,"Dallas-Fort Worth, Texas",United States,58591842
+209,9,2012,Soekarno-Hatta International Airport,CGK/WIII,"Cengkareng, Tangerang, Banten",Indonesia,57730732
+210,10,2012,Dubai International Airport,DXB/OMDB,"Garhoud, Dubai",United Arab Emirates,57684550
+211,11,2012,Frankfurt Airport,FRA/EDDF,"Frankfurt, Hesse",Germany,57520001
+212,12,2012,Hong Kong International Airport,HKG/VHHH,"Chek Lap Kok, Hong Kong",China,56064248
+213,13,2012,Denver International Airport,DEN/KDEN,"Denver, Colorado",United States,53156278
+214,14,2012,Suvarnabhumi Airport,BKK/VTBS,"Bang Phli, Samut Prakan",Thailand,53002328
+215,15,2012,Singapore Changi Airport,SIN/WSSS,Changi,Singapore,51181804
+216,16,2012,Amsterdam Schiphol Airport,AMS/EHAM,"Haarlemmermeer, North Holland",Netherlands,51035590
+217,17,2012,John F. Kennedy International Airport,JFK/KJFK,"Queens, New York, New York",United States,49293587
+218,18,2012,Guangzhou Baiyun International Airport,CAN/ZGGG,"Baiyun-Huadu, Guangzhou, Guangdong",China,48548430
+219,19,2012,Madrid Barajas Airport,MAD/LEMD,"Barajas, Madrid",Spain,45175501
+220,20,2012,Atat�rk International Airport,IST/LTBA,Istanbul,Turkey,44992420
+221,21,2012,Shanghai Pudong International Airport,PVG/ZSPD,"Pudong, Shanghai",China,44880164
+222,22,2012,San Francisco International Airport,SFO/KSFO,"San Mateo County, California",United States,44431894
+223,23,2012,McCarran International Airport,LAS/KLAS,"Las Vegas, Nevada",United States,41666527
+224,24,2012,Charlotte Douglas International Airport,CLT/KCLT,"Charlotte, North Carolina",United States,41226035
+225,25,2012,Phoenix Sky Harbor International Airport,PHX/KPHX,"Phoenix, Arizona",United States,40452009
+226,26,2012,George Bush Intercontinental Airport,IAH/KIAH,"Houston, Texas",United States,40022736
+227,27,2012,Kuala Lumpur International Airport,KUL/WMKK,"Sepang, Selangor",Malaysia,39887866
+228,28,2012,Miami International Airport,MIA/KMIA,"Miami-Dade County, Florida",United States,39467444
+229,29,2012,Seoul Incheon International Airport,ICN/RKSI,Incheon,Republic of Korea,39154375
+230,30,2012,Munich Airport,MUC/EDDM,"Munich, Bavaria",Germany,38360604
+231,31,2012,Sydney Airport,SYD/YSSY,"Sydney, New South Wales",Australia,37342798
+232,32,2012,Leonardo da Vinci-Fiumicino Airport,FCO/LIRF,"Fiumicino, Rome",Italy,36980161
+233,33,2012,Orlando International Airport,MCO/KMCO,"Orlando, Florida",United States,35214430
+234,34,2012,Barcelona Airport,BCN/LEBL,"Barcelona, Catalonia",Spain,35131771
+235,35,2012,Toronto Pearson International Airport,YYZ/CYYZ,"Mississauga, Ontario",Canada,34912456
+236,36,2012,London Gatwick Airport,LGW/EGKK,"Crawley, West Sussex",United Kingdom,34222405
+237,37,2012,Indira Gandhi International Airport,DEL/VIDP,Delhi,India,34211608
+238,38,2012,Newark Liberty International Airport,EWR/KEWR,"Newark, New Jersey",United States,33993962
+239,39,2012,Shanghai Hongqiao International Airport,SHA/ZSSS,"Changning-Minhang, Shanghai",China,33828726
+240,40,2012,Seattle-Tacoma International Airport,SEA/KSEA,"SeaTac, Washington",United States,33219723
+241,41,2012,Minneapolis-Saint Paul International Airport,MSP/KMSP,"Fort Snelling, Minnesota",United States,33125768
+242,42,2012,Narita International Airport,NRT/RJAA,"Narita, Chiba",Japan,32874530
+243,43,2012,S�o Paulo-Guarulhos International Airport,GRU/SBGR,"Guarulhos, S�o Paulo",Brazil,32477646
+244,44,2012,Detroit Metropolitan Wayne County Airport,DTW/KDTW,"Detroit, Michigan",United States,32205358
+245,45,2012,Ninoy Aquino International Airport,MNL/RPLL,"Pasay/Para�aque, Metro Manila",Philippines,31878935
+246,46,2012,Chengdu Shuangliu International Airport,CTU/ZUUU,"Shuangliu-Wuhou, Chengdu, Sichuan",China,31599353
+247,47,2012,Philadelphia International Airport,PHL/KPHI,"Philadelphia, Pennsylvania",United States,30228596
+248,48,2012,Chhatrapati Shivaji International Airport,BOM/VABB,"Mumbai, Maharashtra",India,30038696
+249,49,2012,Shenzhen Bao'an International Airport,SZX/ZGSZ,"Bao'an, Shenzhen, Guangdong",China,29569725
+250,50,2012,Tullamarine International Airport,MEL/YMML,"Melbourne, Victoria",Australia,29431084
+251,1,2011,Hartsfield�Jackson Atlanta International Airport,ATL/KATL,"Atlanta, Georgia",United States,92389023
+252,2,2011,Beijing Capital International Airport,PEK/ZBAA,"Chaoyang-Shunyi, Beijing",China,78675058
+253,3,2011,London Heathrow Airport,LHR/EGLL,"Hillingdon, London",United Kingdom,69433565
+254,4,2011,O'Hare International Airport,ORD/KORD,"Chicago, Illinois",United States,66701241
+255,5,2011,Tokyo International Airport,HND/RJTT,"Ota, Tokyo",Japan,62584826
+256,6,2011,Los Angeles International Airport,LAX/KLAX,"Los Angeles, California",United States,61862052
+257,7,2011,Paris-Charles de Gaulle Airport,CDG/LFPG,"Roissy-en-France, �le-de-France",France,60970551
+258,8,2011,Dallas-Fort Worth International Airport,DFW/KDFW,"Dallas-Fort Worth, Texas",United States,57832495
+259,9,2011,Frankfurt Airport,FRA/EDDF,"Frankfurt, Hesse",Germany,56436255
+260,10,2011,Hong Kong International Airport,HKG/VHHH,"Chek Lap Kok, Hong Kong",China,53328613
+261,11,2011,Denver International Airport,DEN/KDEN,"Denver, Colorado",United States,52849132
+262,12,2011,Soekarno-Hatta International Airport,CGK/WIII,"Cengkareng, Jakarta, Java",Indonesia,51533187
+263,13,2011,Dubai International Airport,DXB/OMDB,"Garhoud, Dubai",United Arab Emirates,50977960
+264,14,2011,Amsterdam Schiphol Airport,AMS/EHAM,"Haarlemmermeer, North Holland",Netherlands,49755252
+265,15,2011,Madrid Barajas Airport,MAD/LEMD,"Barajas, Madrid",Spain,49653055
+266,16,2011,Suvarnabhumi Airport,BKK/VTBS,"Bang Phli, Samut Prakan",Thailand,47910904
+267,17,2011,John F. Kennedy International Airport,JFK/KJFK,"Queens, New York, New York",United States,47644060
+268,18,2011,Singapore Changi Airport,SIN/WSSS,Changi,Singapore,46543845
+269,19,2011,Guangzhou Baiyun International Airport,CAN/ZGGG,"Baiyun-Huadu, Guangzhou, Guangdong",China,45040340
+270,20,2011,Shanghai Pudong International Airport,PVG/ZSPD,"Pudong, Shanghai",China,41447730
+271,21,2011,San Francisco International Airport,SFO/KSFO,"San Mateo County, California",United States,40927786
+272,22,2011,Phoenix Sky Harbor International Airport,PHX/KPHX,"Phoenix, Arizona",United States,40591948
+273,23,2011,McCarran International Airport,LAS/KLAS,"Las Vegas, Nevada",United States,40560285
+274,24,2011,George Bush Intercontinental Airport,IAH/KIAH,"Houston, Texas",United States,40128953
+275,25,2011,Charlotte Douglas International Airport,CLT/KCLT,"Charlotte, North Carolina",United States,39043708
+276,26,2011,Miami International Airport,MIA/KMIA,"Miami-Dade County, Florida",United States,38314389
+277,27,2011,Munich Airport,MUC/EDDM,"Munich, Bavaria",Germany,37763701
+278,28,2011,Kuala Lumpur International Airport,KUL/WMKK,"Sepang, Selangor",Malaysia,37704510
+279,29,2011,Leonardo da Vinci-Fiumicino Airport,FCO/LIRF,"Fiumicino, Rome",Italy,37651222
+280,30,2011,Atat�rk International Airport,IST/LTBA,Istanbul,Turkey,37406025
+281,31,2011,Sydney Airport,SYD/YSSY,"Sydney, New South Wales",Australia,36022614
+282,32,2011,Orlando International Airport,MCO/KMCO,"Orlando, Florida",United States,35356991
+283,33,2011,Seoul Incheon International Airport,ICN/RKSI,Incheon,Republic of Korea,35191825
+284,34,2011,Indira Gandhi International Airport,DEL/VIDP,Delhi,India,34729467
+285,35,2011,Barcelona Airport,BCN/LEBL,"Barcelona, Catalonia",Spain,34387597
+286,36,2011,London Gatwick Airport,LGW/EGKK,"Crawley, West Sussex, England",United Kingdom,33668048
+287,37,2011,Newark Liberty International Airport,EWR/KEWR,"Newark, New Jersey",United States,33577154
+288,38,2011,Toronto Pearson International Airport,YYZ/CYYZ,"Mississauga, Ontario",Canada,33434199
+289,39,2011,Shanghai Hongqiao International Airport,SHA/ZSSS,"Changning-Minhang, Shanghai",China,33112442
+290,40,2011,Minneapolis-Saint Paul International Airport,MSP/KMSP,"Fort Snelling, Minnesota",United States,33074443
+291,41,2011,Seattle-Tacoma International Airport,SEA/KSEA,"SeaTac, Washington",United States,32820060
+292,42,2011,Detroit Metropolitan Wayne County Airport,DTW/KDTW,"Detroit, Michigan",United States,32419181
+293,43,2011,Philadelphia International Airport,PHL/KPHI,"Philadelphia, Pennsylvania",United States,30839130
+294,44,2011,Chhatrapati Shivaji International Airport,BOM/VABB,"Mumbai, Maharashtra",India,30439122
+295,45,2011,S�o Paulo-Guarulhos International Airport,GRU/SBGR,"Guarulhos, S�o Paulo",Brazil,30371131
+296,46,2011,Ninoy Aquino International Airport,MNL/RPLL,"Pasay/Para�aque, Metro Manila",Philippines,29551394
+297,47,2011,Chengdu Shuangliu International Airport,CTU/ZUUU,"Shuangliu-Wuhou, Chengdu, Sichuan",China,29073990
+298,48,2011,Logan International Airport,BOS/KBOS,"Boston, Massachusetts",United States,28866313
+299,49,2011,Shenzhen Bao'an International Airport,SZX/ZGSZ,"Bao'an, Shenzhen, Guangdong",China,28245745
+300,50,2011,Melbourne Airport,MEL/YMML,"Melbourne, Victoria",Australia,28060111
+301,1,2010,Hartsfield�Jackson Atlanta International Airport,ATL/KATL,"Atlanta, Georgia",United States,89331622
+302,2,2010,Beijing Capital International Airport,PEK/ZBAA,"Chaoyang-Shunyi, Beijing",China,73948113
+303,3,2010,O'Hare International Airport,ORD/KORD,"Chicago, Illinois",United States,66774738
+304,4,2010,London Heathrow Airport,LHR/EGLL,"Hillingdon, Greater London, England",United Kingdom,65884143
+305,5,2010,Tokyo International Airport,HND/RJTT,"Ota, Tokyo",Japan,64211074
+306,6,2010,Los Angeles International Airport,LAX/KLAX,"Los Angeles, California",United States,59070127
+307,7,2010,Paris-Charles de Gaulle Airport,CDG/LFPG,"Roissy-en-France, Val d'Oise, �le-de-France",France,58167062
+308,8,2010,Dallas-Fort Worth International Airport,DFW/KDFW,"Dallas-Fort Worth, Texas",United States,56906610
+309,9,2010,Frankfurt Airport,FRA/EDDF,"Frankfurt, Hesse",Germany,53009221
+310,10,2010,Denver International Airport,DEN/KDEN,"Denver, Colorado",United States,52209377
+311,11,2010,Hong Kong International Airport,HKG/VHHH,"Chek Lap Kok, Hong Kong",China,50348960
+312,12,2010,Madrid-Barajas Airport,MAD/LEMD,"Barajas, Madrid",Spain,49844596
+313,13,2010,Dubai International Airport,DXB/OMDB,"Garhoud, Dubai",United Arab Emirates,47180628
+314,14,2010,John F. Kennedy International Airport,JFK/KJFK,"Queens, New York, New York",United States,46514154
+315,15,2010,Amsterdam Airport Schiphol,AMS/EHAM,"Haarlemmermeer, North Holland",Netherlands,45211749
+316,16,2010,Soekarno-Hatta International Airport,CGK/WIII,"Cengkareng, Jakarta, Java",Indonesia,44355998
+317,17,2010,Suvarnabhumi Airport,BKK/VTBS,"Bang Phli, Samut Prakan",Thailand,42784967
+318,18,2010,Singapore Changi Airport,SIN/WSSS,Changi,Singapore,42038777
+319,19,2010,Guangzhou Baiyun International Airport,CAN/ZGGG,"Baiyun-Huadu, Guangzhou, Guangdong",China,40975673
+320,20,2010,Shanghai Pudong International Airport,PVG/ZSPD,"Pudong, Shanghai",China,40578621
+321,21,2010,George Bush Intercontinental Airport,IAH/KIAH,"Houston, Texas",United States,40479569
+322,22,2010,McCarran International Airport,LAS/KLAS,"Las Vegas, Nevada",United States,39757359
+323,23,2010,San Francisco International Airport,SFO/KSFO,"San Mateo County, California",United States,39253999
+324,24,2010,Phoenix Sky Harbor International Airport,PHX/KPHX,"Phoenix, Arizona",United States,38554215
+325,25,2010,Charlotte Douglas International Airport,CLT/KCLT,"Charlotte, North Carolina",United States,38254207
+326,26,2010,Leonardo da Vinci Airport,FCO/LIRF,"Fiumicino, Rome",Italy,36227778
+327,27,2010,Sydney Airport,SYD/YSSY,"Sydney, New South Wales",Australia,35991917
+328,28,2010,Miami International Airport,MIA/KMIA,"Miami-Dade County, Florida",United States,35698025
+329,29,2010,Orlando International Airport,MCO/KMCO,"Orlando, Florida",United States,34877899
+330,30,2010,Munich Airport,MUC/EDDM,"Munich, Bavaria",Germany,34721605
+331,31,2010,Kuala Lumpur International Airport,KUL/WMKK,"Sepang, Selangor",Malaysia,34087636
+332,32,2010,Narita International Airport,NRT/RJAA,"Narita, Chiba",Japan,33815906
+333,33,2010,Seoul Incheon International Airport,ICN/RKSI,Incheon,Republic of Korea,33605579
+334,34,2010,Newark Liberty International Airport,EWR/KEWR,"Newark, New Jersey",United States,33133852
+335,35,2010,Minneapolis-Saint Paul International Airport,MSP/KMSP,"Fort Snelling, Minnesota",United States,32749649
+336,36,2010,Detroit Metropolitan Wayne County Airport,DTW/KDTW,"Detroit, Michigan",United States,32377064
+337,37,2010,Atat�rk International Airport,IST/LTBA,"Yesilk�y, Istanbul",Turkey,32165817
+338,38,2010,Toronto Pearson International Airport,YYZ/CYYZ,"Mississauga, Ontario",Canada,31937895
+339,39,2010,Seattle-Tacoma International Airport,SEA/KSEA,"SeaTac, Washington",United States,31553166
+340,40,2010,London Gatwick Airport,LGW/EGKK,"Crawley, West Sussex, England",United Kingdom,31378644
+341,41,2010,Shanghai Hongqiao International Airport,SHA/ZSSS,"Changning-Minhang, Shanghai",China,31298812
+342,42,2010,Philadelphia International Airport,PHL/KPHI,"Philadelphia, Pennsylvania",United States,30775271
+343,43,2010,Barcelona Airport,BCN/LEBL,"Barcelona, Catalonia",Spain,29197135
+344,44,2010,Indira Gandhi International Airport,DEL/VIDP,Delhi,India,28531607
+345,45,2010,Chhatrapati Shivaji International Airport,BOM/VABB,"Mumbai, Maharashtra",India,28137797
+346,46,2010,Melbourne Airport,MEL/YMML,"Melbourne, Victoria",Australia,27731252
+347,47,2010,S�o Paulo-Guarulhos International Airport,GRU/SBGR,"Guarulhos, S�o Paulo",Brazil,27432346
+348,48,2010,Logan International Airport,BOS/KBOS,"Boston, Massachusetts",United States,27429152
+349,49,2010,Ninoy Aquino International Airport,MNL/RPLL,"Pasay/Para�aque, Metro Manila",Philippines,27148724
+350,50,2010,Shenzhen Bao'an International Airport,SZX/ZGSZ,"Bao'an, Shenzhen, Guangdong",China,26713610
