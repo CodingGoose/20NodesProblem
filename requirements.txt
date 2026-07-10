@@ -1,0 +1,4 @@
+networkx~=3.6.1
+folium~=0.20.0
+pandas~=3.0.3
+numpy~=2.5.1
