@@ -69,15 +69,15 @@ Execution:
 Place the required .csv datasets into the /data directory.
 
 Run any baseline or heuristic solution from the root directory to generate the 20-hub portfolio and view the topological evaluation:
-
+```text
 Bash
 
 python solutions/degree_solution.py
-
+```
 To run the advanced meta-heuristic or economic validation:
-
+```text
 Bash
 
 python solutions/randomized_greedy_solution.py
-
+```
 python solutions/economic_impact_test.py
